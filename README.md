@@ -109,6 +109,9 @@ tripura-homes-real-estate-website/
 ✅ Creating filter sidebar layouts
 ✅ Using CSS media queries for responsiveness
 ✅ Organising project files professionally for GitHub
+
+
+
 🔮 Future Improvements
 🔲 Add working property search functionality
 🔲 Add dynamic filtering using JavaScript
